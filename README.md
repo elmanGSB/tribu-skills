@@ -6,8 +6,13 @@ Custom skills for Paperclip agents at Tribu AI.
 
 | Skill | Description |
 |-------|-------------|
+| [agent-browser-clawdbot](./agent-browser-clawdbot/) | Headless browser automation CLI for AI agents with accessibility tree snapshots |
+| [clawdhub](./clawdhub/) | ClawdHub CLI to search, install, update, and publish agent skills |
 | [cold-email-personalization](./cold-email-personalization/) | Research-driven cold email system with personalization, QA checklists, and scoring rubrics |
 | [frontend-design](./frontend-design/) | Production-grade frontend interfaces with high design quality |
+| [persona-exec-assistant](./persona-exec-assistant/) | Executive assistant — schedule, inbox, and communications management |
+| [persona-event-coordinator](./persona-event-coordinator/) | Event planning — scheduling, invitations, and logistics |
+| [self-improving-agent](./self-improving-agent/) | Continuous improvement through captured learnings, errors, and corrections |
 
 ## Usage
 
